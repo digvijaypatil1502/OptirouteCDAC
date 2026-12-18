@@ -1,0 +1,15 @@
+# Docker
+*.pid
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+**/.env
+**/target/
+**/node_modules/
+**/dist/
+*.log
